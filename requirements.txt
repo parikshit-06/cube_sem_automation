@@ -1,0 +1,8 @@
+pyyaml
+requests
+beautifulsoup4
+openai
+google-ads
+pandas
+scikit-learn
+numpy

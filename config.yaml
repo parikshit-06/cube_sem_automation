@@ -1,0 +1,17 @@
+brand_website: "https://www.examplebrand.in"
+competitor_websites:
+  - "https://www.competitorone.in"
+  - "https://www.competitortwo.in"
+service_locations:
+  - "Mumbai"
+  - "Bangalore"
+  - "Delhi"
+budgets:
+  shopping_ads: 50000
+  search_ads: 70000
+  pmax_ads: 30000
+conversion_rate: 0.02
+currency: "INR"
+target_languages:
+  - "en"
+  - "hi"

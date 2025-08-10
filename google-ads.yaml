@@ -1,0 +1,5 @@
+developer_token: 'YOUR_DEVELOPER_TOKEN'
+client_id: 'YOUR_OAUTH2_CLIENT_ID.apps.googleusercontent.com'
+client_secret: 'YOUR_OAUTH2_CLIENT_SECRET'
+refresh_token: 'YOUR_REFRESH_TOKEN'
+login_customer_id: 'YOUR_MANAGER_ACCOUNT_CUSTOMER_ID'  # Optional, only if using manager account
